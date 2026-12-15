@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,47129,t=>{"use strict";var e=t.i(88502),o=t.i(37754),u=t.i(89423);t.s(["default",0,function(){let{code:t}=(0,o.useParams)();return(0,e.jsx)(u.CountrySkeleton,{code:t})}])}]);

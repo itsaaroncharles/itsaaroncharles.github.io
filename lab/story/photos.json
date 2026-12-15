@@ -1,0 +1,57 @@
+[
+  {
+    "scene": "corridor",
+    "id": "7ttdoSqHlrI",
+    "title": "Long empty institutional corridor with handrails",
+    "photographer": "Quilia",
+    "photographerUrl": "https://unsplash.com/@heyquilia",
+    "unsplashUrl": "https://unsplash.com/photos/7ttdoSqHlrI",
+    "license": "Unsplash License",
+    "focus": 0.47,
+    "note": "Reads as a hospital corridor (wall handrails, polished floor, ceiling panels, vanishing point), with no people and no signage apart from a tiny exit sign at the far end. Caveat: it is evenly lit and beige, not low light, so it needs a strong dark film. The suggested xTi__UtunmA and GUICZru3TrQ never came up in search and their pages are bot-blocked, so I could not see them."
+  },
+  {
+    "scene": "door",
+    "id": "KBuWjEVavM8",
+    "title": "Door ajar with warm light spilling into a dark room",
+    "photographer": "Lan Gao",
+    "photographerUrl": "https://unsplash.com/@langao",
+    "unsplashUrl": "https://unsplash.com/photos/KBuWjEVavM8",
+    "license": "Unsplash License",
+    "focus": 0.82,
+    "note": "Near-black frame with one warm sliver of light around a half-open door and a beam across the floor. Very dark already, with a huge empty area on the left for white text. No people, no text. On phones keep the door (focus 0.82)."
+  },
+  {
+    "scene": "church",
+    "id": "fDVgBxfXE9w",
+    "title": "Church spire in thick fog behind bare trees",
+    "photographer": "Eilis Garvey",
+    "photographerUrl": "https://unsplash.com/@eilisgarvey",
+    "unsplashUrl": "https://unsplash.com/photos/fDVgBxfXE9w",
+    "license": "Unsplash License",
+    "focus": 0.75,
+    "note": "Clearly a church (tall spire with a clock tower, nave behind), half lost in fog and framed by dark bare trees. Low-key already, so white text sits well. Chosen over the suggested otP-aR6zVgw (Pankrazberg church), which I checked: it is lovely but bright and postcard-like. Caveat: the church fills the right third rather than being tiny; it is an ordinary British parish church, not a famous landmark."
+  },
+  {
+    "scene": "citynight",
+    "id": "XjdKAeyCz7Y",
+    "title": "Quiet city of low houses and flats at night, seen from a high balcony",
+    "photographer": "Tsuyoshi Kozu",
+    "photographerUrl": "https://unsplash.com/@tsuyoshikozu",
+    "unsplashUrl": "https://unsplash.com/photos/XjdKAeyCz7Y",
+    "license": "Unsplash License",
+    "focus": 0.5,
+    "note": "Still, sleepy night city from a rooftop stair with a railing in the corner; very different from the dusk car park. Half the frame is black sky for text. No landmark, no legible signs. Caveat: the low tiled houses read as Japanese to anyone who knows them. Rejected a warmer alternative because the Sagrada Familia's cranes were in it."
+  },
+  {
+    "scene": "road",
+    "id": "e-EO5sPKUc0",
+    "title": "People walking away down a long cobbled path towards the setting sun",
+    "photographer": "Jens Freudenau",
+    "photographerUrl": "https://unsplash.com/@jenstakesphotos",
+    "unsplashUrl": "https://unsplash.com/photos/e-EO5sPKUc0",
+    "license": "Unsplash License",
+    "focus": 0.52,
+    "note": "A crowd of small silhouettes, backs to the camera, walking a tree-lined path into the low sun; long shadows come back towards the viewer. Faces are not visible. Caveats: a few people are sitting on benches or pushing bikes, the path ends in a city building rather than an open horizon, and the sky around the sun is bright, so darken the top. Rejected a steppe image whose 'walkers' turned out to be on horseback."
+  }
+]

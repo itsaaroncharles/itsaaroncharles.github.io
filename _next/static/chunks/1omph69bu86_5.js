@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,58379,(o,t,e)=>{t.exports={_:{k:[[0,860,654,1524,921],[.94,860,654,1524,921]],f:[[0,921],[.94,921]],max:1.6,x:1,kp:[[0,860,655,1524,921],[.94,860,655,1524,921]]}}}]);

@@ -1,0 +1,21 @@
+{
+  "frames": 13,
+  "width": 352,
+  "height": 520,
+  "footBaselineY": 510,
+  "hipX": 168,
+  "facing": "right",
+  "loop": "one full stride (left foot forward, right foot forward, back to start); walk-12 flows into walk-00",
+  "sourceFps": 24,
+  "suggestedFps": 12,
+  "groundSpeedPxPerFrame": 18.5,
+  "strideLengthPx": 240,
+  "source": {
+    "title": "A man walking on the beach at sunset",
+    "url": "https://www.pexels.com/video/a-man-walking-on-the-beach-at-sunset-20257639/",
+    "author": "Matthias Groeneveld",
+    "authorUrl": "https://www.pexels.com/@matthiasgroeneveld/",
+    "license": "Pexels License (free for commercial use, no attribution required): https://www.pexels.com/license/"
+  },
+  "note": "Cut out of a backlit beach clip (unique frames 144-174 of the 29.97fps file, every second unique 24fps frame), mirrored to face right. Walks in place: hips held at x=168, feet on the baseline (planted soles at y 509-512). The figure bobs naturally about 18px over the cycle. Ground shadows under the feet were removed along each shoe's sole line, and the face profile was filled from nose to chin so the open mouth doesn't show. Solid #000 with antialiased alpha, lossless WebP. To stop the feet sliding, move the figure about 18.5px per frame at this 520px height (about 240px per loop); scale both with the rendered height."
+}

@@ -1,0 +1,20 @@
+User-Agent: *
+Allow: /
+Allow: /lab/story/
+Allow: /outline/
+Disallow: /lab
+Disallow: /feedback
+Disallow: /numbers
+Disallow: /count
+Disallow: /ask-answer
+Disallow: /ask-index
+Disallow: /faq-index
+Disallow: /faq-match
+Disallow: /listen-audio
+Disallow: /church-info
+Disallow: /outline
+Disallow: /river-walk/details
+Disallow: /sources/more
+Disallow: /saints/*/life
+
+Sitemap: https://itsaaroncharles.github.io/sitemap.xml

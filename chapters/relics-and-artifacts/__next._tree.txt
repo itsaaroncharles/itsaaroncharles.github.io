@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/0hic4mwmxj-e5.css","style"]
+:HL["/_next/static/chunks/3usvwq5_1tfh7.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap","style"]
+:HL["/_next/static/chunks/3a0-dkfmb_9l6.css","style"]
+:HL["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Santa_Capilla%2C_Par%C3%ADs%2C_Francia%2C_2022-11-01%2C_DD_80-82_HDR.jpg/1280px-Santa_Capilla%2C_Par%C3%ADs%2C_Francia%2C_2022-11-01%2C_DD_80-82_HDR.jpg","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"chapters","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"relics-and-artifacts","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"iUjuCpceALe73L63qVO5X"}
